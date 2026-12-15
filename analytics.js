@@ -1,5 +1,5 @@
 (()=>{'use strict';
-if(location.hostname!=='denishkarnati.github.io'||navigator.doNotTrack==='1')return;
+if(location.hostname!=='dinesh-karnati.github.io'||navigator.doNotTrack==='1')return;
 fetch('/analytics-config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{
 const endpoint=c?.goatcounterEndpoint;if(!endpoint)return;
 let u;try{u=new URL(endpoint);}catch{return;}

@@ -2,7 +2,7 @@
 
 An AI-assisted personal desktop companion project created with ChatGPT. The recorded demo shows an animated puppy, desktop controls, and an on-screen prompt interaction.
 
-[Watch the portfolio demo](https://denishkarnati.github.io/#desktop-companion) · [Open the MP4](https://denishkarnati.github.io/media/desktop-companion-demo.mp4)
+[Watch the portfolio demo](https://dinesh-karnati.github.io/#desktop-companion) · [Open the MP4](https://dinesh-karnati.github.io/media/desktop-companion-demo.mp4)
 
 ## My contribution
 
